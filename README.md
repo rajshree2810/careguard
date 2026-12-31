@@ -49,3 +49,5 @@ python -m http.server -d web      # open http://localhost:8000
 `ml/` training and data download · `agent/` tools, agent loop, evaluation · `data/evidence/` MAUDE snapshot (retrieved 2026-12-29) · `web/` static hospital-style UI.
 
 Data: NASA C-MAPSS (Saxena and Goebel); FDA MAUDE via openFDA.
+
+Built by Rajshree Khandare.
