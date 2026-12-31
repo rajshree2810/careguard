@@ -1,0 +1,40 @@
+{
+  "source": "openFDA device adverse event API (MAUDE), api.fda.gov/device/event.json, retrieved 2026-12-29 (openFDA last_updated 2026-12-09)",
+  "caveat": "MDR data cannot establish event rates or compare devices. Reports are examples of failure patterns, not statistics.",
+  "devices": {
+    "ventilator": {
+      "query": "device.generic_name:\"ventilator\" AND event_type:\"Malfunction\"",
+      "total_reports": 480095,
+      "reports": [
+        {"id": "10000491", "date": "2020-04-27", "brand": "PHILIPS RESPIRONICS", "mfr": "RESPIRONICS CALIFORNIA, LLC", "problems": ["Self-Activation or Keying", "Failure to Shut Off"], "text": "While in standby mode the ventilator turned on by itself and would not turn off. Unit sent to biomedical to have the internal battery removed to shut the unit off. Troubleshooting indicated a problem with the user interface."},
+        {"id": "10000497", "date": "2020-04-27", "brand": "PHILIPS RESPIRONICS", "mfr": "RESPIRONICS CALIFORNIA, LLC", "problems": ["Failure to Shut Off"], "text": "During staging of the BiPAP ventilator, the ventilator turned on and could not be shut off by the user. After several attempts by keypad the ventilator was brought to biomedical for analysis and repair."},
+        {"id": "10000611", "date": "2020-04-27", "brand": "TRILOGY 202", "mfr": "RESPIRONICS INC.", "problems": ["Circuit Failure"], "text": "A ventilator was returned to manufacturer service. No harm or injury reported. Service required codes were found in the downloaded error log."},
+        {"id": "10001004", "date": "2020-04-27", "brand": "TRILOGY 100", "mfr": "RESPIRONICS INC", "problems": ["Decrease in Pressure"], "text": "Ventilator service required alarm related to low inspiratory pressure occurred. The device was not in patient use. Returned to the manufacturer service center."},
+        {"id": "10001204", "date": "2020-04-27", "brand": "TRILOGY 100", "mfr": "RESPIRONICS INC", "problems": ["Failure to Recalibrate"], "text": "Ventilator returned to manufacturer for service. No harm or injury reported. The device failed a step during testing and its sensor board needs to be replaced."},
+        {"id": "10001210", "date": "2020-04-27", "brand": "TRILOGY 100", "mfr": "RESPIRONICS INC", "problems": ["Circuit Failure", "Failure to Recalibrate"], "text": "Ventilator was not delivering the set volume. No harm or injury reported. The device failed a step during testing at the service center."}
+      ]
+    },
+    "infusion_pump": {
+      "query": "device.generic_name:\"pump, infusion\" AND event_type:\"Malfunction\" (sorted newest first)",
+      "total_reports": 2199037,
+      "reports": [
+        {"id": "51501141", "date": "2026-11-30", "brand": "Alaris System", "mfr": "CAREFUSION 303, INC.", "problems": ["Break", "Corroded"], "text": "A failure was observed during a planned preventive maintenance or recall remediation service event. No reported patient involvement."},
+        {"id": "51501146", "date": "2026-11-30", "brand": "Alaris System", "mfr": "CAREFUSION 303, INC.", "problems": ["Circuit Failure"], "text": "Front panel is dented and slightly detached from rear casing. No patient involvement."},
+        {"id": "51501267", "date": "2026-11-30", "brand": "Alaris System", "mfr": "CAREFUSION 303, INC.", "problems": ["Electrical /Electronic Property Problem"], "text": "The device does not turn on. No patient involvement."},
+        {"id": "51501268", "date": "2026-11-30", "brand": "Alaris System", "mfr": "CAREFUSION 303, INC.", "problems": ["Circuit Failure"], "text": "Device not working. Cause: faulty fuse block 0.75 amps, faulty syringe logic board."},
+        {"id": "51501269", "date": "2026-11-30", "brand": "Alaris System", "mfr": "CAREFUSION 303, INC.", "problems": ["Break"], "text": "Device not working. Cause: faulty door latch assembly. No patient involvement."}
+      ]
+    },
+    "patient_monitor": {
+      "query": "device.generic_name:\"monitor, physiological, patient\" AND event_type:\"Malfunction\" (sorted newest first)",
+      "total_reports": 7069,
+      "reports": [
+        {"id": "51501258", "date": "2026-11-30", "brand": "Rad-97", "mfr": "Masimo", "problems": ["Unexpected Shutdown"], "text": "Monitor shut down unexpectedly."},
+        {"id": "51503144", "date": "2026-11-30", "brand": "Efficia CM", "mfr": "Philips Medical Systems", "problems": ["Incorrect, Inadequate or Imprecise Result or Readings"], "text": "Monitor showed incorrect or imprecise readings."},
+        {"id": "51503943", "date": "2026-11-30", "brand": "IntelliVue Multi-Measurement Module X3", "mfr": "Philips Medizin Systeme Boeblingen GmbH", "problems": ["High Readings"], "text": "Module reported high readings."},
+        {"id": "51504763", "date": "2026-11-30", "brand": "Tempus Pro, BT Headset Dock", "mfr": "Remote Diagnostic Technologies Ltd.", "problems": ["Operating System Version or Upgrade Problem"], "text": "Complaint received that all parameters are disabled after investigation by the complaint handling team."},
+        {"id": "51505082", "date": "2026-11-30", "brand": "IntelliVue Multi-Measurement Module X3", "mfr": "Philips Medizin Systeme Boeblingen GmbH", "problems": ["Incorrect Measurement"], "text": "Device failed the non-invasive blood pressure (NIBP) accuracy test. No adverse event reported."}
+      ]
+    }
+  }
+}

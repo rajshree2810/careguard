@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CareGuard | Hospital equipment reliability agent</title>
+<meta name="description" content="CareGuard predicts which hospital machine will fail next, finds similar real FDA failure reports, and drafts a work order for a human to approve.">
+<link rel="stylesheet" href="css/style.css?v=1">
+</head>
+<body>
+<div class="app">
+  <aside class="side">
+    <div class="brand"><span class="logo">+</span><div><b>CareGuard</b><small>Equipment reliability</small></div></div>
+    <nav>
+      <a href="#/" data-nav="home"><i>▦</i> Fleet overview</a>
+      <a href="#/queue" data-nav="queue"><i>☰</i> Work orders</a>
+      <a href="#/model" data-nav="model"><i>∿</i> Model and evaluation</a>
+      <a href="#/about" data-nav="about"><i>?</i> How it works</a>
+    </nav>
+    <div class="side-note">
+      <b>Demo data</b>
+      Sensor data is NASA C-MAPSS (aircraft engines) used as a stand-in. Failure reports are real FDA MAUDE reports. Not for clinical use.
+    </div>
+  </aside>
+  <main>
+    <header class="top">
+      <div><h1 id="title">Fleet overview</h1><p id="subtitle"></p></div>
+      <div class="top-r"><span class="pill live">● Demo mode</span><span class="pill" id="clock"></span></div>
+    </header>
+    <section id="view"></section>
+  </main>
+</div>
+<script src="js/app.js?v=1"></script>
+</body>
+</html>

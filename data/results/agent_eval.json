@@ -1,0 +1,15 @@
+{
+  "fleet": "C-MAPSS FD001 test engines (100)",
+  "rul_rmse_ensemble": 20.1,
+  "spearman_risk_vs_true_rul": -0.83,
+  "top10_recall_agent": 0.6,
+  "top10_recall_age_based_schedule": 0.4,
+  "top10_recall_random": 0.1,
+  "tool_calls": 244,
+  "tool_call_success_rate": 1.0,
+  "work_orders_drafted": 36,
+  "groundedness_rate": 1.0,
+  "retrieval_p_at_3_tfidf": 0.5,
+  "retrieval_p_at_3_keyword_baseline": 0.5,
+  "retrieval_eval_note": "8 queries over 16 hand-labelled MAUDE reports; very small, indicative only"
+}
