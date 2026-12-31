@@ -2,7 +2,7 @@
 
 **Predict which machine fails next. Find similar real FDA failure reports. Draft the work order. A human approves.**
 
-Live demo: https://careguard-demo.vercel.app (see the repo description for the current link)
+Live demo: https://careguard-tau.vercel.app
 
 ![status](https://img.shields.io/badge/demo-decision%20support%20only-orange)
 
